@@ -159,14 +159,14 @@ const secondaryImg = b.image || '/images/hero-3.jpeg';
             </div>
           </div>
 
-          <!-- OVERLAPPING ROUNDED IMAGE DUO (Original Restored) -->
-          <div class="mb-12 reveal">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <!-- SIDE-BY-SIDE ROUNDED IMAGE DUO (Clean, no overlap) -->
+          <div class="mb-12">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
               <div class="relative rounded-2xl overflow-hidden h-56 sm:h-64 shadow-md group bg-brand-dark">
                 <img
                   src={secondaryImg}
                   alt={`${b.title} operations focus`}
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   onerror="this.onerror=null;this.src='/images/hero-2.jpg';"
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
@@ -176,11 +176,11 @@ const secondaryImg = b.image || '/images/hero-3.jpeg';
                 </div>
               </div>
 
-              <div class="relative rounded-2xl overflow-hidden h-56 sm:h-64 shadow-md group sm:-translate-x-8 sm:-translate-y-2 bg-brand-dark">
+              <div class="relative rounded-2xl overflow-hidden h-56 sm:h-64 shadow-md group bg-brand-dark">
                 <img
                   src="/images/capability-feature.jpeg"
                   alt={`${b.title} capability planning`}
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   onerror="this.onerror=null;this.src='/images/hero-3.jpeg';"
                 />
                 <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/80 via-transparent to-transparent"></div>
