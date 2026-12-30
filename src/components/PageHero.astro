@@ -14,8 +14,8 @@ const {
   eyebrow,
   description,
   breadcrumb,
-  image = '/images/hero-1.jpg',
-  fallbackImage = '/images/hero-1.jpg',
+  image = '/images/hero-1.webp',
+  fallbackImage = '/images/hero-1.webp',
   minHeight = 'min-h-[460px] sm:min-h-[520px]',
 } = Astro.props;
 ---
@@ -26,7 +26,7 @@ const {
     <img
       src={image}
       alt={title}
-      class="w-full h-full object-cover object-center brightness-105"
+      class="w-full h-full object-cover object-center brightness-110"
       onerror={`this.onerror=null;this.src='${fallbackImage}';`}
     />
     <!-- Balanced dark navy gradient scrim -->
@@ -66,4 +66,9 @@ const {
       </div>
     </div>
   </div>
+
+  <!-- Subtle representative imagery disclaimer -->
+  <span class="absolute bottom-3 right-4 sm:right-6 z-10 text-[10px] text-white/50 hidden sm:inline tracking-wide">
+    Representative imagery
+  </span>
 </section>

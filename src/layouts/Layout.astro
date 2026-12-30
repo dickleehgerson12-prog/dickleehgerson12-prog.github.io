@@ -11,7 +11,7 @@ export interface Props {
 const {
   title,
   description = 'S&J NIUGINI LIMITED — Building Opportunities. Delivering Solutions. A 100% Papua New Guinean owned diversified enterprise based in Port Moresby.',
-  image = '/images/hero-2.jpg',
+  image = '/images/hero-2.webp',
 } = Astro.props;
 
 const currentPath = Astro.url.pathname;
@@ -382,8 +382,11 @@ const navLinks = [
       <!-- Background Image + Dark Overlay -->
       <div class="absolute inset-0">
         <img
-          src="/images/hero-2.jpg"
-          alt="S&J NIUGINI Footer Background"
+          src="/images/hero-2.webp"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
           class="w-full h-full object-cover object-center opacity-25"
           onerror="this.style.display='none'"
         />
@@ -559,7 +562,7 @@ const navLinks = [
 
         <!-- 3. ORANGE COPYRIGHT & SCROLL-TO-TOP BAR -->
         <div class="mt-10 bg-brand-accent text-white rounded-t-2xl px-6 sm:px-10 py-5 relative">
-          <div class="max-w-[1560px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-3 text-sm font-medium">
+          <div class="max-w-[1560px] mx-auto flex flex-col sm:flex-row justify-between items-center gap-3 text-sm font-medium pr-12 sm:pr-16">
             <p>
               Copyright &copy; {new Date().getFullYear()}{' '}
               <span class="font-extrabold">S&amp;J Niugini Limited</span>{' '}
@@ -569,8 +572,17 @@ const navLinks = [
             <div class="flex items-center gap-3 sm:gap-4 font-semibold">
               <a href="/privacy" class="hover:underline transition-all">Privacy Policy</a>
               <span class="w-px h-4 bg-white/50"></span>
-              <a href="/terms" class="hover:underline transition-all">Terms &amp; Condition</a>
+              <a href="/terms" class="hover:underline transition-all">Terms &amp; Conditions</a>
             </div>
+          </div>
+
+          <div class="max-w-[1560px] mx-auto mt-3 text-[11px] text-white/85 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+            <span>
+              Registered in Papua New Guinea · 100% Papua New Guinean Owned · IPA &amp; TIN Registered
+            </span>
+            <span>
+              Gerehu Stage 2, Port Moresby, National Capital District
+            </span>
           </div>
 
           <!-- Floating White Scroll-to-Top Button -->

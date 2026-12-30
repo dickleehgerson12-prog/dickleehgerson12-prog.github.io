@@ -12,25 +12,25 @@ const teamMembers = [
     name: 'Jimmy Andy',
     role: 'Director',
     initials: 'JA',
-    image: '/images/shareholders/jimmy-andy.jpg',
+    image: '/images/teams/jimmy-andy.jpg',
   },
   {
     name: 'Manu Joe',
     role: 'General Manager',
     initials: 'MJ',
-    image: '/images/shareholders/manu-joe.jpg',
+    image: '/images/teams/manu-joe.jpg',
   },
   {
     name: 'Charlie Doe',
     role: 'Operations Manager',
     initials: 'CD',
-    image: '/images/shareholders/charlie-doe.jpg',
+    image: '/images/teams/charlie-doe.jpg',
   },
   {
-    name: 'Join Our Team',
-    role: 'Future Team Members',
-    initials: '+',
-    image: '/images/why-4.jpg',
+    name: 'Executive Management',
+    role: 'Supported by Specialist Advisory',
+    initials: 'EX',
+    image: '/images/teams/executive-management.jpg',
   },
 ];
 
@@ -51,8 +51,8 @@ const advantages = [
     eyebrow="Corporate Profile"
     description="S&J NIUGINI LIMITED is a 100% Papua New Guinean owned and registered enterprise based in Port Moresby, committed to integrity, operational excellence, and sustainable national development."
     breadcrumb="About Us"
-    image="/images/hero-1.jpg"
-    fallbackImage="/images/hero-1.jpg"
+    image="/images/hero-1.webp"
+    fallbackImage="/images/hero-1.webp"
   />
 
   <!-- ==========================================
@@ -72,7 +72,7 @@ const advantages = [
               src="/images/why-1.jpeg"
               alt="Papua New Guinea enterprise"
               class="w-full h-full object-cover object-center"
-              onerror="this.src='/images/hero-2.jpg'"
+              onerror="this.src='/images/hero-2.webp'"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/75 via-brand-dark/20 to-transparent"></div>
             <div class="absolute bottom-4 left-5 right-10">
@@ -247,7 +247,7 @@ const advantages = [
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 max-w-7xl mx-auto items-start">
         {teamMembers.map((m) => (
           <TeamMemberCard
             name={m.name}

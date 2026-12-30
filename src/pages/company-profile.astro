@@ -17,19 +17,32 @@ const divisions = [
 <Layout title="Company Profile" description="Downloadable company profile for S&J NIUGINI LIMITED — overview, ownership, mission, vision, values, and business divisions.">
 
   <PageHero
-    title="Company Profile"
+    title="S&J NIUGINI LIMITED"
     eyebrow="Corporate Document"
     description="Download or print the official company profile of S&J NIUGINI LIMITED."
     breadcrumb="Company Profile"
-    image="/images/hero-3.jpeg"
+    image="/images/hero-3.webp"
     minHeight="min-h-[320px] sm:min-h-[360px]"
   />
 
-  <!-- Print button bar -->
+  <!-- Download & Print bar -->
   <div class="bg-brand-light py-4 print:hidden reveal">
-    <div class="max-w-[1560px] mx-auto px-6 lg:px-10 flex justify-end">
-      <button onclick="window.print()" class="bg-brand-accent hover:bg-orange-600 text-white font-bold text-sm px-6 py-2.5 rounded-full transition-colors">
-        Download / Print as PDF
+    <div class="max-w-[1560px] mx-auto px-6 lg:px-10 flex flex-wrap justify-end gap-3">
+      <a
+        href="/documents/snj-niugini-company-profile.pdf"
+        download
+        class="bg-brand-dark hover:bg-brand-surface text-white font-bold text-sm px-6 py-2.5 rounded-full transition-colors inline-flex items-center gap-2"
+      >
+        Download PDF
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 4v12m0 0l-4-4m4 4l4-4M4 20h16" />
+        </svg>
+      </a>
+      <button
+        onclick="window.print()"
+        class="bg-brand-accent hover:bg-orange-600 text-white font-bold text-sm px-6 py-2.5 rounded-full transition-colors"
+      >
+        Print Page
       </button>
     </div>
   </div>

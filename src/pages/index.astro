@@ -26,6 +26,7 @@ const fmtDate = (d: Date) =>
   d.toLocaleDateString('en-AU', { year: 'numeric', month: 'short', day: 'numeric' });
 
 // 3. Hero Slides Data (4 slides with unique watermarks)
+// To replace with authentic PNG imagery, add photos in /public/images/local/ and update these image paths.
 const heroSlides = [
   {
     eyebrow: '100% Papua New Guinean Owned',
@@ -33,7 +34,8 @@ const heroSlides = [
     titleLine2: 'Delivering Solutions.',
     desc: 'S&J NIUGINI LIMITED is a registered PNG company based in Port Moresby, developing a diversified portfolio across multiple sectors.',
     watermark: 'SOLUTIONS',
-    image: '/images/hero-1.jpg',
+    image: '/images/hero-1.webp',
+    brightness: 'brightness-115',
   },
   {
     eyebrow: 'Diversified Enterprise · Port Moresby',
@@ -41,7 +43,8 @@ const heroSlides = [
     titleLine2: '& Supply Chain Vision.',
     desc: 'Developing coordinated freight, transport, warehousing, and procurement capabilities to support PNG businesses and government agencies.',
     watermark: 'LOGISTICS',
-    image: '/images/hero-2.jpg',
+    image: '/images/hero-2.webp',
+    brightness: 'brightness-105',
   },
   {
     eyebrow: 'National Infrastructure & Property',
@@ -49,7 +52,8 @@ const heroSlides = [
     titleLine2: 'Through Enterprise.',
     desc: 'Planned capabilities across construction, civil works, real estate, property management, and automotive fleet solutions.',
     watermark: 'CONSTRUCTION',
-    image: '/images/hero-3.jpeg',
+    image: '/images/hero-3.webp',
+    brightness: 'brightness-105',
   },
   {
     eyebrow: 'Technology & Professional Services',
@@ -57,7 +61,8 @@ const heroSlides = [
     titleLine2: 'For a Growing Nation.',
     desc: 'Advancing PNG organisations through planned IT, electronic supplies, business consultancy, and professional support services.',
     watermark: 'TECHNOLOGY',
-    image: '/images/hero-4.jpg',
+    image: '/images/hero-4.webp',
+    brightness: 'brightness-115',
   },
 ];
 
@@ -156,7 +161,7 @@ const journeyStats = [
             <img
               src={slide.image}
               alt={slide.eyebrow}
-              class="w-full h-full object-cover object-center brightness-110 contrast-105"
+              class={`w-full h-full object-cover object-center ${slide.brightness || 'brightness-110'} contrast-105`}
             />
             <div class="absolute inset-0 bg-gradient-to-r from-brand-dark/90 via-brand-dark/55 to-transparent"></div>
             <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-brand-dark/50 to-transparent"></div>
@@ -169,7 +174,7 @@ const journeyStats = [
               style="
                 font-size: clamp(6rem, 15vw, 14rem);
                 color: transparent;
-                -webkit-text-stroke: 2px rgba(255, 255, 255, 0.12);
+                -webkit-text-stroke: 2px rgba(255, 255, 255, 0.10);
                 margin-left: -0.5rem;
               "
             >
@@ -188,8 +193,8 @@ const journeyStats = [
                 class="font-extrabold leading-[1.07] tracking-[-0.025em] text-white drop-shadow-md"
                 style="font-size: clamp(2.4rem, 4.8vw, 4.75rem);"
               >
-                <span class="block whitespace-normal sm:whitespace-nowrap">{slide.titleLine1}</span>
-                <span class="block text-brand-accent whitespace-normal sm:whitespace-nowrap">{slide.titleLine2}</span>
+                <span class="block whitespace-normal md:whitespace-nowrap">{slide.titleLine1}</span>
+                <span class="block text-brand-accent whitespace-normal md:whitespace-nowrap">{slide.titleLine2}</span>
               </h1>
 
               <p class="mt-5 lg:mt-6 text-base lg:text-xl text-gray-100 leading-relaxed max-w-[600px]">
@@ -218,6 +223,9 @@ const journeyStats = [
               </div>
             </div>
           </div>
+          <span class="absolute bottom-14 right-4 sm:right-6 z-10 text-[10px] text-white/50 hidden sm:inline tracking-wide">
+            Representative imagery
+          </span>
         </div>
       ))}
     </div>
@@ -317,7 +325,7 @@ const journeyStats = [
               src="/images/why-3.jpeg"
               alt="Port Moresby, Papua New Guinea"
               class="w-full h-full object-cover object-center absolute inset-0"
-              onerror="if(this.src.indexOf('hero-1')===-1){this.src='/images/hero-1.jpg';}else{this.src='/images/hero-2.jpg';}"
+              onerror="if(this.src.indexOf('hero-1')===-1){this.src='/images/hero-1.webp';}else{this.src='/images/hero-2.webp';}"
             />
           </div>
 
