@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { FORM_ENDPOINTS } from '../../config/forms';
 
 export async function getStaticPaths() {
   const businesses = await getCollection('businesses');
@@ -28,8 +29,6 @@ const statusLabel =
     : b.status === 'planned'
     ? 'Planned'
     : 'Under Development';
-
-const FORMSPREE_ID = 'https://formspree.io/f/mrpkokvv';
 
 const divisionWhyPoints = [
   'Clear, transparent quotation and requirement review process',
@@ -261,7 +260,7 @@ const secondaryImg = b.image || '/images/hero-3.jpeg';
                   Send a quick requirement for {b.title} and our team will respond.
                 </p>
 
-                <form action={FORMSPREE_ID} method="POST" class="mt-5 space-y-3.5">
+                <form action={FORM_ENDPOINTS.division} method="POST" class="mt-5 space-y-3.5">
                   <input type="hidden" name="_form_type" value="division_appointment" />
                   <input type="hidden" name="_subject" value={`${b.title} Enquiry — S&J NIUGINI`} />
                   <input type="hidden" name="division" value={b.title} />

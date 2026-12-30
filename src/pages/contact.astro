@@ -3,8 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import FaqSection from '../components/FaqSection.astro';
 import SectionHeading from '../components/SectionHeading.astro';
-
-const FORMSPREE_CONTACT = 'https://formspree.io/f/mrpkokvv';
+import { FORM_ENDPOINTS } from '../config/forms';
 
 const divisions = [
   'Logistics',
@@ -150,7 +149,7 @@ const divisions = [
           <!-- Form Container -->
           <div class="relative z-10 p-6 sm:p-10 lg:p-12">
             <form
-              action={FORMSPREE_CONTACT}
+              action={FORM_ENDPOINTS.contact}
               method="POST"
               enctype="multipart/form-data"
               class="space-y-4 max-w-lg"

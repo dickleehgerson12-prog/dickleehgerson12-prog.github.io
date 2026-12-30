@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { FORM_ENDPOINTS } from '../config/forms';
 import DivisionCard from '../components/DivisionCard.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { getCollection } from 'astro:content';
@@ -590,7 +591,7 @@ const journeyStats = [
               Need to discuss a requirement? Send a quick message and our team will follow up.
             </p>
 
-            <form action="https://formspree.io/f/mrpkokvv" method="POST" class="mt-6 space-y-4">
+            <form action={FORM_ENDPOINTS.newsletter} method="POST" class="mt-6 space-y-4">
               <input type="hidden" name="_form_type" value="appointment" />
               <input type="hidden" name="_subject" value="Quick Appointment Enquiry — S&J NIUGINI" />
               <div class="hidden"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>

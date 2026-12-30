@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { FORM_ENDPOINTS } from '../config/forms';
 
 export interface Props {
   title: string;
@@ -401,7 +402,7 @@ const navLinks = [
           </div>
 
           <form
-            action="https://formspree.io/f/mrpkokvv"
+            action={FORM_ENDPOINTS.newsletter}
             method="POST"
             class="flex items-center w-full lg:w-[480px] bg-white/[0.06] border border-white/15 rounded-full p-1.5 backdrop-blur-md"
           >

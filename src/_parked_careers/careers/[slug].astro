@@ -3,8 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import PageHero from '../../components/PageHero.astro';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import EnquiryForm from '../../components/EnquiryForm.astro';
-
-const FORMSPREE_CAREERS = 'https://formspree.io/f/mrpkokvv';
+import { FORM_ENDPOINTS } from '../../config/forms';
 
 export async function getStaticPaths() {
   const jobs = await getCollection('careers');
@@ -54,7 +53,7 @@ const fmtDate = (d: Date) =>
           <p class="text-sm text-brand-text mb-4">
             Submit your details below with your CV or resume attached.
           </p>
-          <EnquiryForm endpoint={FORMSPREE_CAREERS} formType="contact" />
+          <EnquiryForm endpoint={FORM_ENDPOINTS.contact} formType="contact" />
         </div>
       </aside>
     </div>

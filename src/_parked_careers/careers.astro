@@ -5,8 +5,7 @@ import FaqSection from '../components/FaqSection.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import EnquiryForm from '../components/EnquiryForm.astro';
-
-const FORMSPREE_CAREERS = 'https://formspree.io/f/mrpkokvv';
+import { FORM_ENDPOINTS } from '../config/forms';
 type CareerEntry = CollectionEntry<'careers'>;
 
 const jobs = (await getCollection('careers'))
@@ -95,7 +94,7 @@ const fmtDate = (d: Date) =>
             />
           </div>
           <div id="careers-form">
-            <EnquiryForm endpoint={FORMSPREE_CAREERS} formType="contact" />
+            <EnquiryForm endpoint={FORM_ENDPOINTS.contact} formType="contact" />
           </div>
         </div>
 

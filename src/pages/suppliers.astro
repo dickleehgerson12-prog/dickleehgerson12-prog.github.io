@@ -4,9 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import FaqSection from '../components/FaqSection.astro';
 import SectionHeading from '../components/SectionHeading.astro';
 import EnquiryForm from '../components/EnquiryForm.astro';
-
-// ⚠️ Use your Formspree endpoint here
-const FORMSPREE_SUPPLIER = 'https://formspree.io/f/mrpkokvv';
+import { FORM_ENDPOINTS } from '../config/forms';
 ---
 
 <Layout title="Suppliers & Partnerships" description="Register your interest as a supplier, contractor, or business partner with S&J NIUGINI LIMITED.">
@@ -121,7 +119,7 @@ const FORMSPREE_SUPPLIER = 'https://formspree.io/f/mrpkokvv';
               align="center"
             />
           </div>
-          <EnquiryForm endpoint={FORMSPREE_SUPPLIER} formType="supplier" />
+          <EnquiryForm endpoint={FORM_ENDPOINTS.supplier} formType="supplier" />
         </div>
 
         <aside class="space-y-6 reveal-right">
