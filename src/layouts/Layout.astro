@@ -11,7 +11,7 @@ export interface Props {
 const {
   title,
   description = 'S&J NIUGINI LIMITED — Building Opportunities. Delivering Solutions. A 100% Papua New Guinean owned diversified enterprise based in Port Moresby.',
-  image = '/images/hero-2.webp',
+  image = '/images/og-image.png',
 } = Astro.props;
 
 const currentPath = Astro.url.pathname;
@@ -100,6 +100,33 @@ const navLinks = [
         "areaServed": "PG"
       },
       "sameAs": activeSocialUrls
+    })} />
+    <!-- LocalBusiness structured data -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "S&J NIUGINI LIMITED",
+      "image": "https://snjniugini.com/images/og-image.png",
+      "logo": "https://snjniugini.com/images/og-image.png",
+      "url": "https://snjniugini.com",
+      "telephone": "+675-7343-5622",
+      "email": "accounts@snjniugini.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gerehu Stage 2",
+        "addressLocality": "Port Moresby",
+        "addressRegion": "National Capital District",
+        "addressCountry": "PG"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:30",
+          "closes": "17:00"
+        }
+      ],
+      "priceRange": "$$"
     })} />
   </head>
   <body class="bg-brand-white text-brand-text font-sans antialiased flex flex-col min-h-screen">
@@ -413,7 +440,9 @@ const navLinks = [
             <input type="hidden" name="_subject" value="Newsletter Subscription — S&J NIUGINI" />
             <div class="hidden"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
 
+            <label for="newsletter-email" class="sr-only">Email address</label>
             <input
+              id="newsletter-email"
               type="email"
               name="email"
               required
@@ -519,7 +548,7 @@ const navLinks = [
                 <li><a href="/businesses/real-estate" class="hover:text-brand-accent transition-colors">Real Estate &amp; Property</a></li>
                 <li><a href="/businesses/construction" class="hover:text-brand-accent transition-colors">Construction &amp; Civil Works</a></li>
                 <li><a href="/businesses/professional-services" class="hover:text-brand-accent transition-colors">Professional Services</a></li>
-                <li><a href="/businesses/technology-solutions" class="hover:text-brand-accent transition-colors">Technology Solutions</a></li>
+                <li><a href="/businesses/technology-solutions" class="hover:text-brand-accent transition-colors">ICT &amp; Digital Solutions</a></li>
                 <li><a href="/businesses/other-products-services" class="hover:text-brand-accent transition-colors">Other Products &amp; Agriculture</a></li>
               </ul>
             </div>

@@ -13,7 +13,7 @@ const divisions = [
   'Construction',
   'Professional Services',
   'Wholesale & Retail',
-  'Technology Solutions & Electronic Products',
+  'ICT & Digital Solutions',
   'Automotive Dealership',
   'Other Products & Services (including Agricultural Products)',
   'General / Not Sure Yet',
@@ -205,8 +205,13 @@ const divisions = [
     </button>
   </div>
 
-  <!-- Status messages -->
-  <div data-status class="hidden rounded-md p-4 text-sm"></div>
+  <!-- Status messages (screen-reader announceable) -->
+  <div
+    data-status
+    aria-live="polite"
+    role="status"
+    class="hidden rounded-md p-4 text-sm"
+  ></div>
 </form>
 
 <script>

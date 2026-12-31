@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://dickleehgerson12-prog.github.io',
+  site: 'https://snjniugini.com',
   integrations: [sitemap()],
   vite: {
     plugins: [tailwindcss()],
